@@ -1,0 +1,107 @@
+/* === Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between; /* TESLA chapda, menyu markazda, keyingi bo‘limlar o‘ngda */
+  align-items: center;
+  padding: 20px 60px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: white;
+  z-index: 10;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  flex: 1; /* TESLA logosi chapda */
+  font-size: 24px;
+  letter-spacing: 5px;
+  font-weight: bold;
+  text-align: left;
+}
+
+nav {
+  flex: 2; /* menyu markazda */
+  display: flex;
+  justify-content: center;
+}
+
+nav ul {
+  display: flex;
+  gap: 80px;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #3b6ef8;
+}
+
+
+/* === Hero Section === */
+.hero {
+  background: url('car.jpg') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.hero h1 {
+  font-size: 60px;
+  color: white;
+  margin-bottom: 20px;
+  text-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 30px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn.blue {
+  background: #3b6ef8;
+  color: white;
+}
+
+.btn.blue:hover {
+  background: #2655d8;
+}
+
+.btn.white {
+  background: white;
+  color: black;
+}
+
+.btn.white:hover {
+  background: #f1f1f1;
+}
